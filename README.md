@@ -22,14 +22,18 @@ One skill folder is used across all hosts; there are no host-specific implementa
 
 | Agent | Project installation | Invocation |
 | --- | --- | --- |
-| [Katara Axon](https://katara.com/#axon) | `.agents/skills/rsa-watch/` | Type `$` and select `rsa-watch` |
+| [Katara Axon](https://katara.com/#axon) | Included in Axon 0.0.88 and later | Type `$` and select `rsa-watch` |
 | [OpenAI Codex](https://developers.openai.com/codex/skills/) | `.agents/skills/rsa-watch/` | `$rsa-watch` in CLI/IDE; use the skill picker where available |
 | [Claude Code](https://code.claude.com/docs/en/skills) | `.claude/skills/rsa-watch/` | `/rsa-watch` |
 | Other [Agent Skills](https://agentskills.io/specification) hosts | Host's documented skill directory | Host-specific |
 
-In Axon, approve **Use This Project's Skills?** when opening the project, then check Settings → Skills if needed. See the [Axon skills documentation](https://docs.katara.com/customers/axon-skills/) for setup details. Organization policy may prevent loading a skill. Axon and Codex can share the same project copy.
+In [Katara Axon](https://katara.com/#axon) 0.0.88 and later, RSA Watch is included. Type `$` and select `rsa-watch`; nothing to install. To let Axon use it without being asked, switch it on in Settings → Skills. See the [Axon skills documentation](https://docs.katara.com/customers/axon-skills/) for setup details. Organization policy may prevent loading a skill.
+
+New Katara accounts get $5 in free credits, enough to try RSA Watch in Axon. The credits expire 30 days after sign-up.
 
 ## Install
+
+Katara Axon 0.0.88 and later include RSA Watch; skip this section. For older Axon versions, the manual path is `.agents/skills/rsa-watch/`.
 
 Clone [chrisfusillo/rsa-watch](https://github.com/chrisfusillo/rsa-watch), then copy the skill into your project. Review the files before installing; cloning is an installation step, never part of a scan.
 
