@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.1.0 (unreleased)
+## 0.1.0 — 2026-11-29
 
 - Initial MIT-licensed, instruction-only RSA dependency inventory skill.
 - Separate RSA-2048, other sizes, unknown sizes, potential use, and unverified components; track vendor control independently.
