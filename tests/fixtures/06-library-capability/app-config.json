@@ -1,0 +1,6 @@
+{
+  "selected": true,
+  "operation": "verify",
+  "algorithm": "ECDSA",
+  "curve": "P-256"
+}

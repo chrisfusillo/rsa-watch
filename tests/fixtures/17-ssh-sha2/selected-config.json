@@ -1,0 +1,13 @@
+{
+  "selected": true,
+  "component": "ssh-host-auth",
+  "host_key_algorithm": "RSA",
+  "host_key_bits": 3072,
+  "HostKeyAlgorithms": [
+    "rsa-sha2-512",
+    "rsa-sha2-256"
+  ],
+  "KexAlgorithms": [
+    "curve25519-sha256"
+  ]
+}

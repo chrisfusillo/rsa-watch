@@ -1,0 +1,8 @@
+{
+  "environment": "production",
+  "selected": true,
+  "component": "backup-key-wrap",
+  "operation": "wrap-data-key",
+  "algorithm": "RSA-OAEP-256",
+  "key_reference": "managed-key-placeholder"
+}

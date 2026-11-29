@@ -1,0 +1,7 @@
+{
+  "selected": true,
+  "component": "conflicting-signer",
+  "key_reference": "same-key",
+  "algorithm": "RSA-PSS",
+  "modulus_bits": 2048
+}

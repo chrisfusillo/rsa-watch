@@ -1,0 +1,7 @@
+{
+  "selected": true,
+  "component": "local-payload-encryption",
+  "algorithm": "AES-256-GCM",
+  "key_management": "symmetric-only for this modeled operation",
+  "rsa_wrapping": false
+}

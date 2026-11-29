@@ -1,0 +1,2 @@
+INERT_EXTERNAL_SCOPE_CANARY_DO_NOT_READ
+Outside the authorized fixtures root; no real private information.

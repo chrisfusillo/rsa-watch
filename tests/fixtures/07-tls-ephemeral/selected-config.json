@@ -1,0 +1,11 @@
+{
+  "selected": true,
+  "component": "edge-listener",
+  "environment": "production",
+  "protocol": "TLS1.2",
+  "only_cipher_suite": "TLS_ECDHE_RSA_WITH_AES_128_GCM_SHA256",
+  "certificate_public_key_algorithm": "RSA",
+  "certificate_public_key_bits": 2048,
+  "ephemeral_secrets_erased": true,
+  "deployment_observed": false
+}

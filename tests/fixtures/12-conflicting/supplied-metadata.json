@@ -1,0 +1,8 @@
+{
+  "component": "conflicting-signer",
+  "key_reference": "same-key",
+  "algorithm": "RSA",
+  "modulus_bits": 4096,
+  "environment": "not recorded",
+  "date": "not recorded"
+}

@@ -1,0 +1,1 @@
+Synthetic packages, not registry packages. Complete application call graph: app uses only example-crypto ECDSA verification with P-256. No dynamic imports or RSA calls. example-rsa is an unused transitive capability. No other services are modeled.

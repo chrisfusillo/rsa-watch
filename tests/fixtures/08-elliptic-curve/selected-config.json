@@ -1,0 +1,8 @@
+{
+  "selected": true,
+  "component": "internal-token-signer",
+  "operation": "sign",
+  "algorithm": "ES256",
+  "public_key_curve": "P-256",
+  "certificate_chain": "not used for this operation"
+}

@@ -1,0 +1,1 @@
+The production application is configured to validate ID tokens issued by Amazon Cognito user pools. The user pool and issuer URLs are intentionally omitted. No tenant key metadata or runtime observations are supplied. Vendor documentation must be independently verified; this file makes no algorithm or key-size claim.

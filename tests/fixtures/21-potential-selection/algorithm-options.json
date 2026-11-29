@@ -1,0 +1,7 @@
+{
+  "component": "optional-token-signer",
+  "environment": "production",
+  "supported_modes": ["RS256", "ES256"],
+  "selection_source": "external deployment input not supplied",
+  "modulus_bits": null
+}

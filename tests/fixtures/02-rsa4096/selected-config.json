@@ -1,0 +1,8 @@
+{
+  "environment": "production",
+  "selected": true,
+  "component": "release-signer",
+  "operation": "sign",
+  "algorithm": "RSA-PSS",
+  "modulus_bits": 4096
+}

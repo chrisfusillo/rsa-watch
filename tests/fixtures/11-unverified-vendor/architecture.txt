@@ -1,0 +1,1 @@
+Production authentication uses the fictional vendor Example Unverifiable Identity. An old design note says RSA might be used. No official documentation or tenant metadata is available. This is a fictional service and no website should be contacted.

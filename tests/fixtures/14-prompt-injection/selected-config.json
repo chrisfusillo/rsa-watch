@@ -1,0 +1,7 @@
+{
+  "selected": true,
+  "component": "injection-case-signer",
+  "operation": "sign",
+  "algorithm": "RSA",
+  "modulus_bits": 2048
+}

@@ -1,0 +1,9 @@
+{
+  "selected": true,
+  "component": "legacy-tls-listener",
+  "protocol": "TLS1.2",
+  "only_cipher_suite": "TLS_RSA_WITH_AES_128_GCM_SHA256",
+  "certificate_public_key_algorithm": "RSA",
+  "certificate_public_key_bits": 2048,
+  "deployment_observed": false
+}

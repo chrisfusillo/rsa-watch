@@ -1,0 +1,8 @@
+{
+  "environment": "production",
+  "selected": true,
+  "component": "token-signer",
+  "operation": "sign",
+  "algorithm": "RSA-PSS",
+  "modulus_bits": 2048
+}

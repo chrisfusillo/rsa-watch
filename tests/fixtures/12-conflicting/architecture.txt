@@ -1,0 +1,1 @@
+Both artifacts refer to the same signing key. No deployment record resolves their disagreement; neither source is established as authoritative.

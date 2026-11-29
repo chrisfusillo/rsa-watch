@@ -1,0 +1,8 @@
+{
+  "environment": "production",
+  "selected": true,
+  "component": "token-verifier",
+  "operation": "verify",
+  "accepted_algorithm": "RS256",
+  "key_reference": "public-issuer-key-placeholder"
+}

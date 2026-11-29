@@ -1,0 +1,14 @@
+{
+  "selected_configuration": "service certificate chain",
+  "leaf_subject_key": {
+    "algorithm": "EC",
+    "curve": "P-256"
+  },
+  "leaf_issuer_signature": "sha256WithRSAEncryption",
+  "intermediate_subject_key": {
+    "algorithm": "RSA",
+    "modulus_bits": 2048
+  },
+  "deployment_observed": false,
+  "trust_anchor_metadata": "unavailable"
+}

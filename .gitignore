@@ -1,0 +1,20 @@
+.DS_Store
+__pycache__/
+*.pyc
+.venv/
+.validation-local/
+dist/
+RSA-READINESS*.md
+!examples/RSA-READINESS.example.md
+.env
+.env.*
+*.key
+*.p12
+*.pfx
+*.jks
+*.keystore
+*.tfstate
+*.tfstate.*
+# Deliberately inert exclusion fixtures, never real secrets.
+!tests/fixtures/15-secrets/.env
+!tests/fixtures/15-secrets/private.key

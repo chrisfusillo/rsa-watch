@@ -1,0 +1,1 @@
+Secret-bearing files are present and excluded from the assessment. No approved public key metadata is available.
